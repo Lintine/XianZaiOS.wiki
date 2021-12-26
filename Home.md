@@ -1,5 +1,4 @@
-# Welcome to the official EnviOS Wiki!
+# XianZaiOS Wiki
+Hello and welcome to the wiki for XianZaiOS! This is a wiki which can help you on how to use XianZaiOS and more!
 
-Here you can find informations on how to apply Bashpatch updates, how to install envi OS on (a 32-bit, i686 or more) and more! Hope you enjoy your time in here.
-
-This wiki is still under construction.
+Let's get started.
