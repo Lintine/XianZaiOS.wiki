@@ -17,8 +17,3 @@ To set your wallpaper,
 
 You're ready to use the official wallpapers.
 
-[box=FAQ]
-- Why are the wallpapers not directly in the KDE System wide wallpaper directory?
-
-We don't know.
-[/box]
