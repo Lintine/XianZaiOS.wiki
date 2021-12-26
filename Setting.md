@@ -2,6 +2,8 @@
 
 This is a category-page about different sections that show you how to customise your system.
 
+[Wallpaper](https://github.com/Lintine/XianZaiOS/wiki/Setting#wallpaper)
+
 # Wallpaper
 To set your wallpaper, 
 
